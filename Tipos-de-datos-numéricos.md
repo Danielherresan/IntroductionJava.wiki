@@ -17,9 +17,10 @@ Tipos de datos para números flotantes (con decimales):
 float: Ocupan 4 bytes de memoria y su rango es de 1.40129846432481707e-45 hasta 3.40282346638528860e+38. Así como long, debemos colocar una letra F al final.
 double: Ocupan 8 bytes de memoria y su rango es de 4.94065645841246544e-324d hasta 1.79769313486231570e+308d.
 Por ejemplo:
-
+```java
 // Double:
 double nD = 123.456123456;
 
 // Float
 float nF = 123.456F;
+```
