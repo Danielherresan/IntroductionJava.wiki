@@ -2,7 +2,7 @@ Una variable es un espacio de memoria (RAM) que contiene un dato de tipo numéri
 
 Las variables en Java se componen de un nombre único y un valor que puede cambiar a lo largo de la ejecución del programa. Al declarar las variables debemos definir el tipo de dato que vamos a usar y un punto y coma al final:
 
-´´´java
+```java
 // Variables.java
 
 public class Variables {
@@ -20,4 +20,4 @@ public class Variables {
     String eployeeName = "Anahí Salgado";
   }
 }
-´´´
+```
