@@ -12,6 +12,9 @@ TipoDato nombreVariable[];
 // 2. Definir el tamaño del array, la cantidad de elementos
 // que podemos guardar en el array:
 TipoDato[] nombreVariable = new TipoDato[capacidad];
+
+// Array de dos dimensiones:
+TipoDato[][] cities = new String[númeroFilas][númeroColumnas];
 ```
 
 ## Indices y busqueda de elementos en Arrays
@@ -20,9 +23,5 @@ Los índices son variables simples que nos ayudan a identificar las posiciones e
 Para guardar un valor en alguna posición de nuestro array solo debemos usar el índice de la siguiente forma:
 ```java
 nombreVariable[indice] = valor;
-
-
-// Array de dos dimensiones:
-TipoDato[][] cities = new String[númeroFilas][númeroColumnas];
 ```
 Ya que los arrays pueden guardar multiples elementos, la convención es escribir los nombres de las variables en plural.
