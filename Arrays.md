@@ -13,6 +13,14 @@ TipoDato nombreVariable[];
 // que podemos guardar en el array:
 TipoDato[] nombreVariable = new TipoDato[capacidad];
 
+## Indices y busqueda de elementos en Arrays
+Los índices son variables simples que nos ayudan a identificar las posiciones en un arreglo. Estas variables siempre guardan números, comienzan en 0 e incrementan de arriba a abajo y de izquierda a derecha a medida que guardamos más elementos en nuestros arrays.
+
+Para guardar un valor en alguna posición de nuestro array solo debemos usar el índice de la siguiente forma:
+```java
+nombreVariable[indice] = valor;
+```
+
 // Array de dos dimensiones:
 TipoDato[][] cities = new String[númeroFilas][númeroColumnas];
 ```
