@@ -19,7 +19,7 @@ Los índices son variables simples que nos ayudan a identificar las posiciones e
 Para guardar un valor en alguna posición de nuestro array solo debemos usar el índice de la siguiente forma:
 ```java
 nombreVariable[indice] = valor;
-```
+
 
 // Array de dos dimensiones:
 TipoDato[][] cities = new String[númeroFilas][númeroColumnas];
