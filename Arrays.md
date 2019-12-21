@@ -12,6 +12,7 @@ TipoDato nombreVariable[];
 // 2. Definir el tamaño del array, la cantidad de elementos
 // que podemos guardar en el array:
 TipoDato[] nombreVariable = new TipoDato[capacidad];
+```
 
 ## Indices y busqueda de elementos en Arrays
 Los índices son variables simples que nos ayudan a identificar las posiciones en un arreglo. Estas variables siempre guardan números, comienzan en 0 e incrementan de arriba a abajo y de izquierda a derecha a medida que guardamos más elementos en nuestros arrays.
