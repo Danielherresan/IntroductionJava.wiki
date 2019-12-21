@@ -24,3 +24,5 @@ Vamos a documentar la función convertToDolar. Recuerda que esta función devuel
 Para que el IDE muestre la descripción y documentación de las funciones debemos entrar a IntelliJ IDEA > Preferences > Editor > General > Code Complettion y habilitar la opción de Show the documentarion popup.
 
 ¡No olvides documentar todas las funciones que has escrito hasta ahora!
+## Tags Java Docs
+![Tags Java Docs](https://github.com/Danielherresan/IntroductionJava/blob/master/src/main/java/dan/herr/san/intr/Session7/etiquetasjavadoc.jpg?raw=true)
