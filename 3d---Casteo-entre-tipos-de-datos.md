@@ -1,8 +1,7 @@
 
-Java nos ayuda a realizar casteo automático de los tipos de datos más chicos a otros más grandes.
+Java nos ayuda a realizar casteo automático de los tipos de datos más pequeños a otros más grandes.
 
-Sin embargo, en algunos casos vamos a necesitar realizar un cast manualmente, así como aprendimos en la clase anterior ((dataType) variableOperación).
-
+Sin embargo, en algunos casos vamos a necesitar realizar un cast manualmente.
 Por ejemplo: supongamos que declaramos dos variables a y b de tipo int y una variable c de tipo double que es igual a la división de las primeras dos variables.
 
 En este caso, aunque definimos que el tipo de dato de c es double, Java automáticamente convertirá el resultado de la división a tipo int, ya que este es el tipo de datos de las dos variables que dividimos, pero seguirá respetando que la variable c es de tipo double y añadirá un decimal al final (.0).
