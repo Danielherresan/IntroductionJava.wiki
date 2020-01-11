@@ -11,7 +11,3 @@ En este curso aprenderemos los fundamentos de Java Standard Edition: la sintaxis
 
 Pero no te preocupes. Java sigue filosofía de Write Once, Run Anywhere (WORA), por lo que todo lo que aprendas en este curso lo podrás aplicar también con Java EE.
 
-Puedes continuar tu ruta de aprendizaje de Java SE con estos otros cursos:
-
-Curso de Java SE: Orientado a Objetos
-Curso de Java SE: Programación Funcional
